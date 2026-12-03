@@ -9,8 +9,11 @@ Each day gets a folder under `data/` with four files:
 |---|---|
 | `alerts.jsonl` | Every auction flip the mod alerted. |
 | `unsold.jsonl` | Alerted flips nobody bought within their usual time between sales. Includes the item's upgrades, the listing it was compared against, the volume used, and what copies sold for afterwards. |
-| `missed.jsonl` | BINs bought within 2 minutes of listing, clearly under value, that the mod did **not** alert. Each has the reason: `PRE-API` (no API snapshot ever showed it), `REJECTED: <rule>` (the mod saw it and said no), or `NOT JUDGED`. |
+| `missed.jsonl` | BINs bought within 2 minutes of listing, clearly under value, that the mod did **not** alert, with the reason: `REJECTED: <rule>`, `BETWEEN SNAPSHOTS` (listed and bought before the next API snapshot), `UNKNOWN` (this collector skipped a snapshot) or `NOT JUDGED`. Rows from 3 Dec 2026 labelled `PRE-API` mix the `BETWEEN SNAPSHOTS` and `UNKNOWN` kinds, so don't read them as proof of faster-than-API buying. |
 | `summary.jsonl` | Counts every 10 minutes. |
+
+[`flippers/`](flippers/README.md) lists the accounts that buy these items most, how quickly, and
+what they resell them for.
 
 These files are what the mod's valuation rules get tuned from.
 
