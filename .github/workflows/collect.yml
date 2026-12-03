@@ -37,6 +37,12 @@ jobs:
           key: state-${{ github.run_id }}
           restore-keys: state-
 
+      # Only when the cache is empty (it expires after a week unused).
+      - name: Fall back to the saved state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: "[ -s state/sales.json ] || gh release download state-seed -D state || true"
+
       - name: Collect
         run: |
           git config user.name "skyflipper-collector"
