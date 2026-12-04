@@ -54,10 +54,13 @@ jobs:
             mins=$(( left < 50 ? left : 50 ))
             day=$(date -u +%F)
             # Buyer and resale lookups take a few minutes; run them alongside so collecting never pauses.
-            timeout 40m python3 tools/flippers.py 250 & buyers=$!
+            # The price forecast only does any work once a day.
+            timeout 25m python3 tools/flippers.py 250 & buyers=$!
+            timeout 45m python3 tools/events.py state/sales.json events/forecast.json & prices=$!
             java -jar collector/skyflipper-collector.jar "$mins" state "data/$day" | tail -n 30 || true
             wait $buyers || true
-            git add data flippers
+            wait $prices || true
+            git add data flippers $(ls -d events 2>/dev/null)
             git commit -q -m "data $(date -u +%FT%TZ)" || true
             git pull -q --rebase || true
             git push -q || true
