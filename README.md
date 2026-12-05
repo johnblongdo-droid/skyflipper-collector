@@ -17,6 +17,13 @@ what they resell them for.
 
 These files are what the mod's valuation rules get tuned from.
 
+The [`supply`](../../tree/supply) branch holds one file, `supply.txt`, replaced after every 50-minute
+chunk: the competition over the last 3 days. For each item and 5% price bucket it lists how many copies
+were listed there (seen within 15 minutes of going up), and how many of them sold within 12 and 24
+hours. A listing only counts once its 12 or 24 hours have passed. The mod downloads it so a fresh install knows at once how quickly copies sell at each price. The
+first line is when it was written, then `KEY bucket listed12 sold12 listed24 sold24`, where bucket `b`
+covers prices from 1.05^b to 1.05^(b+1).
+
 The jar in `collector/` is built from the mod's source with `tools/gradle.sh collectorJar`.
 Run it anywhere with Java 25:
 

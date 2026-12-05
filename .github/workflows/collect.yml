@@ -64,6 +64,14 @@ jobs:
             git commit -q -m "data $(date -u +%FT%TZ)" || true
             git pull -q --rebase || true
             git push -q || true
+            # The 3 days of competition at each price. It changes every chunk, so it goes to its own
+            # branch as a single commit, replaced each time, instead of growing main's history.
+            if [ -s state/supply.txt ]; then
+              blob=$(git hash-object -w state/supply.txt)
+              tree=$(printf '100644 blob %s\tsupply.txt\n' "$blob" | git mktree)
+              commit=$(git commit-tree "$tree" -m "supply $(date -u +%FT%TZ)")
+              git push -qf origin "$commit:refs/heads/supply" || true
+            fi
           done
 
       - name: Save state
