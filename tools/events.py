@@ -133,9 +133,11 @@ weekly = lambda p: min(p['quick_status']['buyMovingWeek'], p['quick_status']['se
 with open(sales_file, encoding='utf8') as f: sales = json.load(f)['sales']
 traded = collections.Counter()
 for key, rows in sales.items():
-    tag = re.split('[^A-Z0-9_]', key)[0]
-    # Pets mix rarities and levels in one price; cosmetics barely trade.
-    if tag and tag not in bz and not tag.startswith('PET_') and len(rows) >= 5: traded[tag] += sum(r[1] for r in rows)
+    # Pets go by type: PET_GRIFFIN_T_LEGENDARY_L100 is priced as PET_GRIFFIN. That price mixes rarities and
+    # levels, so a pet only gets a forecast when the moves still agree, as Griffin's do (-40% after each
+    # of Diana's last 23 terms).
+    tag = key.split('_T_')[0] if key.startswith('PET_') else re.split('[^A-Z0-9_]', key)[0]
+    if tag and tag not in bz and len(rows) >= 5: traded[tag] += sum(r[1] for r in rows)
 items = [(t, True) for t in sorted(bz, key=lambda k: -weekly(bz[k]))[:N_BZ]] + [(t, False) for t, _ in traded.most_common(N_AH)]
 items += [k for k in known if k not in items]
 
