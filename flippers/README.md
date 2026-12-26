@@ -1,36 +1,36 @@
 # Fast buyers
 
-Accounts that bought 3 or more of the underpriced items this collector saw. Updated 2026-12-26 06:33 UTC.
+Accounts that bought 3 or more of the underpriced items this collector saw. Updated 2026-12-26 07:23 UTC.
 
 **Synced** is the share bought 8-16 s after a snapshot's stamp, which is when the public API starts serving it. A high share suggests a tool watching the API. It does not prove that the account is automated.
 
 | Account | Buys | Spent | Synced | Resold so far | Profit on those | Median time to resell | Buys most |
 |---|---|---|---|---|---|---|---|
 | `037e76e0bf594a8f9f3f2405439100ca` | 1500 | 14585M | 51% | 1426 | +2148.8M | 17 min | SLAYENT_RING, PET_ENDERMAN, PET_GUARDIAN |
-| `58096d96943e4208ba71c43eb9f3d69b` | 1459 | 15833M | 0% | 1256 | +1963.9M | 15 min | SLAYENT_RING, MINOS_RELIC, MASTER_SKULL_TIER_4 |
+| `58096d96943e4208ba71c43eb9f3d69b` | 1462 | 15848M | 0% | 1261 | +1973.3M | 15 min | SLAYENT_RING, MINOS_RELIC, MASTER_SKULL_TIER_4 |
 | `d8408b59a7ae40a290aa826cc9a285d9` | 674 | 7964M | 53% | 554 | +965.0M | 17 min | GOLEMHEART, GOBLIN_OMELETTE_SPICY, AUTO_RECOMBOBULATOR |
 | `e40bbb10712f4b96a569bb7197cdc889` | 588 | 19286M | 33% | 548 | +2437.8M | 14 min | MITHRIL_DRILL_2, ARCHFIEND_DICE, OVERFLUX_CAPACITOR |
-| `648550fe2d7c4316944c70d19efdfef2` | 541 | 4715M | 1% | 528 | +706.8M | 15 min | SLAYENT_RING, PET_MITHRIL_GOLEM, PET_GUARDIAN |
+| `648550fe2d7c4316944c70d19efdfef2` | 541 | 4715M | 1% | 528 | +706.8M | 15 min | SLAYENT_RING, PET_MITHRIL_GOLEM, PET_MOOSHROOM_COW |
 | `bc8bd3f51673449ea0a650809abd99ff` | 493 | 14364M | 0% | 467 | +3411.9M | 22 min | HIGH_CLASS_ARCHFIEND_DICE, SLAYENT_RING, MINOS_RELIC |
-| `019269adf28b45a8ad8654880f6b11ed` | 412 | 4133M | 12% | 249 | +893.1M | 580 min | PET_MITHRIL_GOLEM, PET_TIGER, PET_GUARDIAN |
+| `019269adf28b45a8ad8654880f6b11ed` | 412 | 4133M | 12% | 249 | +893.1M | 580 min | PET_MITHRIL_GOLEM, PET_TIGER, PET_SHEEP |
 | `1c5ea2f968b14f8ba4e0a1e9f76ee7cf` | 373 | 9790M | 13% | 262 | +1657.9M | 382 min | SLAYENT_RING, EVER_REGENERATING_HEART, MITHRIL_DRILL_2 |
-| `694d3a405efb4a26a95f6e5e0cc4742f` | 369 | 16194M | 19% | 272 | +3689.3M | 121 min | PET_ENDERMAN, PET_GRIFFIN, MITHRIL_DRILL_2 |
-| `b59eb0a0326e47d6a9900198bb5ea9ab` | 339 | 2481M | 0% | 313 | +370.8M | 32 min | MITHRIL_DRILL_2, SCYTHE_BLADE, MINOS_RELIC |
+| `694d3a405efb4a26a95f6e5e0cc4742f` | 372 | 16308M | 19% | 273 | +3705.1M | 120 min | PET_ENDERMAN, PET_GRIFFIN, MITHRIL_DRILL_2 |
+| `b59eb0a0326e47d6a9900198bb5ea9ab` | 339 | 2481M | 0% | 313 | +370.8M | 32 min | MITHRIL_DRILL_2, MYTHOS_LEGGINGS, STARRED_SHADOW_ASSASSIN_LEGGINGS |
 | `3f46df5b049a484baed029e462606123` | 337 | 1873M | 25% | 316 | +649.4M | 38 min | SCYTHE_BLADE, SLAYENT_RING, STARRED_SHADOW_ASSASSIN_LEGGINGS |
 | `c03a9c570e9f4b30bb62bb6f4c1271df` | 335 | 5473M | 4% | 328 | +1547.3M | 55 min | PET_MITHRIL_GOLEM, PET_SQUID, PET_MEGALODON |
-| `eb5c82491f8c4b62bccb4c6f18dc0bd2` | 319 | 4999M | 16% | 287 | +842.3M | 31 min | MINOS_RELIC, MITHRIL_DRILL_2, TITANIUM_CLOAK |
-| `7c7fbd91c2a14b5d9d070b646fe183a9` | 314 | 3792M | 34% | 291 | +512.8M | 41 min | MITHRIL_DRILL_2, MINOS_RELIC, PET_MEGALODON |
+| `eb5c82491f8c4b62bccb4c6f18dc0bd2` | 319 | 4999M | 16% | 287 | +842.3M | 31 min | MITHRIL_DRILL_2, MINOS_RELIC, TITANIUM_CLOAK |
+| `7c7fbd91c2a14b5d9d070b646fe183a9` | 314 | 3792M | 34% | 291 | +512.8M | 41 min | MITHRIL_DRILL_2, MINOS_RELIC, MYTHOS_LEGGINGS |
 | `1bc022c63cf24f929c31d91ab12a6d99` | 307 | 2504M | 0% | 293 | +355.9M | 16 min | MASTER_SKULL_TIER_4, PET_MITHRIL_GOLEM, PET_SHEEP |
 | `e5df36ff266c4c7fbc5ddd7fbaa7da89` | 305 | 1365M | 0% | 277 | +211.4M | 12 min | OVERFLUX_CAPACITOR, PET_ITEM_COMBAT_SKILL_BOOST_EPIC, SLAYENT_RING |
 | `5bc9ed6231bf463a9b028ed05d3de132` | 304 | 2069M | 16% | 282 | +558.2M | 46 min | SLAYENT_RING, OVERFLUX_CAPACITOR, STARRED_SHADOW_ASSASSIN_CHESTPLATE |
-| `9817cfa5703c4eb8b266a92ab1186cb0` | 294 | 6301M | 3% | 277 | +1230.8M | 61 min | PET_MITHRIL_GOLEM, MINOS_RELIC, PET_SKELETON |
+| `9817cfa5703c4eb8b266a92ab1186cb0` | 294 | 6301M | 3% | 281 | +1238.1M | 61 min | PET_MITHRIL_GOLEM, MINOS_RELIC, PET_SKELETON |
 | `753c775cff624dae8c6afe8f49c0d0ad` | 282 | 5546M | 2% | 270 | +1449.1M | 78 min | SLAYENT_RING, PET_ENDERMAN, PET_MEGALODON |
-| `e7b5ad30f6f94b3993db1d2fb37661b5` | 276 | 10502M | 4% | 253 | +3328.5M | 52 min | PET_GRIFFIN, PET_ENDERMAN, MITHRIL_DRILL_2 |
-| `20d5ce4724b840758fa98dc78b648926` | 275 | 1773M | 1% | 242 | +175.6M | 9 min | PRESTIGE_CHOCOLATE_REALM, SOULWEAVER_GLOVES, SCYTHE_BLADE |
-| `7a71a1170c3d4c85bb4ba4421ace9708` | 268 | 16538M | 7% | 243 | +3642.5M | 131 min | PET_SCATHA, PET_ENDERMAN, PET_GRIFFIN |
-| `5b89835f1c044b06b197e71fb4d1fccf` | 267 | 7143M | 35% | 244 | +844.2M | 88 min | PET_GRIFFIN, PET_ENDERMAN, PET_MITHRIL_GOLEM |
+| `20d5ce4724b840758fa98dc78b648926` | 282 | 1866M | 1% | 245 | +191.0M | 9 min | PRESTIGE_CHOCOLATE_REALM, MASTER_SKULL_TIER_4, SOULWEAVER_GLOVES |
+| `e7b5ad30f6f94b3993db1d2fb37661b5` | 280 | 10922M | 5% | 254 | +3339.9M | 52 min | PET_GRIFFIN, PET_ENDERMAN, MITHRIL_DRILL_2 |
+| `7a71a1170c3d4c85bb4ba4421ace9708` | 268 | 16538M | 7% | 243 | +3642.5M | 131 min | PET_SCATHA, PET_ENDERMAN, PET_ENDER_DRAGON |
+| `5b89835f1c044b06b197e71fb4d1fccf` | 267 | 7143M | 35% | 244 | +844.2M | 88 min | PET_GRIFFIN, PET_ENDERMAN, HIGH_CLASS_ARCHFIEND_DICE |
 | `b96d110817fc434792c1859b620ae00a` | 262 | 9155M | 13% | 242 | +1796.7M | 241 min | PET_GRIFFIN, PET_ENDERMAN, PET_MITHRIL_GOLEM |
-| `01091b616a1b4688a8a71b0bf9ace6b3` | 255 | 8154M | 15% | 223 | +1617.7M | 84 min | PET_ENDERMAN, PET_MITHRIL_GOLEM, SLAYENT_RING |
+| `01091b616a1b4688a8a71b0bf9ace6b3` | 255 | 8154M | 15% | 223 | +1617.7M | 84 min | PET_ENDERMAN, SLAYENT_RING, PET_MITHRIL_GOLEM |
 
 ## Up for sale now
 
@@ -38,8 +38,8 @@ Unsold listings among each account's last 10 auctions.
 
 | Account | Listed for |
 |---|---|
-| `58096d96943e4208ba71c43eb9f3d69b` | Golden Gift 2.2M; Wolf Ring 6.5M; Runeblade Artifact 16.7M; Eternal Hoof 9.8M; Kingfisher Dye 18.0M; [Lvl 100] Mithril Golem 16.5M |
+| `58096d96943e4208ba71c43eb9f3d69b` | Wolf Ring 6.5M; Bucket of Dye 2.0M; Wolf Ring 6.5M; Runeblade Artifact 16.7M; Kingfisher Dye 18.0M; Day Saver 14.4M |
 | `d8408b59a7ae40a290aa826cc9a285d9` | Anguish Artifact 50.9M; Gratitude Artifact 134.4M |
-| `019269adf28b45a8ad8654880f6b11ed` | [Lvl 100] Ghoul 34.8M; Blazing Jade Belt 60.0M;  Auto Recombobulator 3000 23.6M;  Scarf's Grimoire 41.5M; Erudite Deific Spade 44.5M;  Ancient Shadow Assassin Chestplate ✪✪✪✪✪ 21.3M |
-| `1c5ea2f968b14f8ba4e0a1e9f76ee7cf` | Jaded Helmet of Divan 76.0M; Suspicious Giant's Sword ✪✪✪ 52.6M;  Ancient Shadow Assassin Chestplate ✪✪✪✪✪ 13.9M; Moonglade Helix Chopper ✪✪✪✪✪ 15.0M; [Lvl 68] Parrot 22.2M; [Lvl 96] Orchid Mantis 70.7M |
-| `694d3a405efb4a26a95f6e5e0cc4742f` | Groovy Helix Chestplate 19.4M; Submerged Frozen Blaze Chestplate ✪✪✪✪✪ 87.0M; Submerged Frozen Blaze Leggings ✪✪✪✪✪ 87.0M; Withered Giant's Sword ✪✪✪✪✪ 89.1M; Warped Aspect of the Void 80.5M; Paladin Mineral Helmet Skin 71.0M |
+| `019269adf28b45a8ad8654880f6b11ed` | Eternal Hoof 17.4M;  Ancient Shadow Assassin Boots ✪✪✪✪✪ 11.9M; [Lvl 100] Monkey 23.6M; [Lvl 100] Mithril Golem 20.6M; Blazing Jade Belt 60.0M;  Auto Recombobulator 3000 23.6M |
+| `1c5ea2f968b14f8ba4e0a1e9f76ee7cf` | Suspicious Giant's Sword ✪✪✪ 52.6M;  Ancient Shadow Assassin Chestplate ✪✪✪✪✪ 13.9M; Moonglade Helix Chopper ✪✪✪✪✪ 15.0M; [Lvl 68] Parrot 22.2M; [Lvl 96] Orchid Mantis 70.7M; [Lvl 100] Mosquito 41.2M |
+| `694d3a405efb4a26a95f6e5e0cc4742f` | [Lvl 76] Enderman 28.6M; Helix Leggings 7.8M; [Lvl 100] Seal 94.0M; Fabled Pooch Sword 59.2M; Groovy Helix Chestplate 19.4M; Withered Giant's Sword ✪✪✪✪✪ 89.1M |
